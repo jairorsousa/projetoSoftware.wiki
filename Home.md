@@ -1,7 +1,5 @@
 
 ***
-
-***
 #Visão geral#
  Projeto do curso de S.I da FACIMP. Disciplina de Projeto de Software. Turma do 4 periodo 2015. O propósito desse projeto  é a criação  de um Sistema web para inscrições e emissões de certificados em eventos acadêmicos.
 #Cliente#
@@ -16,7 +14,6 @@
    *Relatórios
 
 #Funcões Básicas#
- (o que o sistema deve fazer.)
  Requisitos iniciais. [Clique Aqui](https://github.com/jairophp/projetoSoftware/wiki/Requisitos-iniciais)
 #Atributos#
  (caracteristicas ou qualidade não funcionais do sistema)
