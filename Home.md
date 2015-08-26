@@ -17,7 +17,7 @@
 
 #Funcões Básicas#
  (o que o sistema deve fazer.)
- Link dos requisitos iniciais.
+ Requisitos iniciais. [Clique Aqui](https://github.com/jairophp/projetoSoftware/wiki/Requisitos-iniciais)
 #Atributos#
  (caracteristicas ou qualidade não funcionais do sistema)
 
