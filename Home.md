@@ -15,7 +15,7 @@
  (caracteristicas ou qualidade não funcionais do sistema)
 
 ##atividades## 
-   ###   caso de Usos com base nos requisitos proposto
+   ###   caso de Usos com base nos requisitos proposto ###
        Atividade do dia 25 de agosto foi dividida em quatro grupos, ficando da seguinte forma:
           Grupo 1 = Jairo, Victor e Reyvick (R01, R06, R10, R15, R19)
           Grupo 2 = Rubem    (R02, R07, R11, R14, R18)
