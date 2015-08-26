@@ -13,7 +13,7 @@ CNPJ - obrigatório.
 
 ENDEREÇO - não obrigatório.
 
-[RF002] - Cadastro de tipos de locais
+###[RF002] - Cadastro de tipos de locais
 
 Permite o cadastro dos tipos de locais que a instituição usará para o evento. Ex: Sala, Auditório, Laboratório.
 
@@ -23,7 +23,7 @@ CÓDIGO - Obrigatório.
 
 NOME - Obrigatório.
 
-[RF003] - Cadastro de locais
+###[RF003] - Cadastro de locais
 
 Permite o cadastro dos locais que a instituição usará para o evento. Ex: Sala 102 do bloco 02 - 50 vagas, Laboratório A no Bloco 03 25 vagas
 
@@ -39,7 +39,7 @@ BLOCO
 
 CAPACIDADE - Obrigatório e maior que zero.
 
-[RF004] - Cadastro de turno
+###[RF004] - Cadastro de turno
 
 Permite cadastrar turnos de funcionamento de um curso.
 
@@ -49,7 +49,7 @@ CÓDIGO - Obrigatório
 
 NOME - Obrigatório
 
-[RF005] - Cadastro de cursos
+###[RF005] - Cadastro de cursos
 
 Permite o cadastro dos cursos da instituição.
 
@@ -61,7 +61,7 @@ NOME - Obrigatório
 
 TURNO - Obrigatório
 
-[RF006] - Cadastro de eventos acadêmicos
+###[RF006] - Cadastro de eventos acadêmicos
 
 Permite o cadastro dos eventos acadêmicos que o sistema irá gerenciar.
 
@@ -85,7 +85,7 @@ CARGA HORARIA - Obrigatório
 
 [Jorge] - O sistema deverá relacionar o evento ao curso responsável. [Nonilton] - Este requisito foi removido por conflito de normalização do banco de dados
 
-[RF007] - Cadastro de sessões
+###[RF007] - Cadastro de sessões
 
 Permite o cadastro das sessões de tempo do evento. Ex.: 1 Horário, 2 Horário ou todos os horários.
 
@@ -99,7 +99,7 @@ HORA INICIO - Obrigatório
 
 HORA FINAL - Obrigatório
 
-[RF008] - Cadastro de tipos de atividades
+###[RF008] - Cadastro de tipos de atividades
 
 Permite o cadastro dos tipos de atividades que o evento terá. Ex: Palestra, workshop, mesa redonda, Defesa de artigos...
 
@@ -109,7 +109,7 @@ CÓDIGO - Obrigatório
 
 NOME - Obrigatório
 
-[RF009] - Cadastro de palestrantes
+###[RF009] - Cadastro de palestrantes
 
 Permite o cadastro das pessoas que irão ministrar as atividades do evento. (Importante para emissão do certificado - informar o cpf).
 
@@ -129,7 +129,7 @@ TELEFONE
 
 CPF - Obrigatório
 
-[RF010] - Cadastro de Organizadores
+###[RF010] - Cadastro de Organizadores
 
 Permite o cadastro das pessoas envolvidas na organização para emissão de certificados.
 
@@ -167,7 +167,7 @@ SESSÃO DE TEMPO - Obrigatório
 
 CARGA HORARIA - Obrigatório
 
-[RF012] - Controle de inscrições de ouvintes
+###[RF012] - Controle de inscrições de ouvintes
 
 Permite que o ouvinte efetue o seu cadastro no evento e monte a sua grade de atividades.
 
@@ -193,7 +193,7 @@ LISTA DE ATIVIDADES - Obrigatório
 
 [Jorge] - Seria interessante ter um requisito relativo à emissão de boleto para pagamento de inscrição. (Mesmo que o pagto. seja em espécie na hora do evento) [Nonilton] - Requisitos futuros (se um dia necessário).
 
-[RF013] - Emissão de cartão de acesso
+###[RF013] - Emissão de cartão de acesso
 
 Emite o cartão da inscrição do ouvinte listando as atividades que o mesmo está inscrito.
 
@@ -231,7 +231,7 @@ LOCAL DA ATIVIDADE
 
 LISTA DOS INSCRITOS (NOMES)
 
-[RF015] - Emissão da lista de inscritos nas atividades
+###[RF015] - Emissão da lista de inscritos nas atividades
 
 Ex: Palestra de R.I - 40 Inscritos. Dados da impressão
 
@@ -263,7 +263,7 @@ CARGA HORARIA DA ATIVIDADE
 
 NOME DO PALESTRANTE
 
-[RF017] - Emissão de certificados para ouvintes
+###[RF017] - Emissão de certificados para ouvintes
 
 Emite os certificados dos ouvintes através do CPF.
 
@@ -283,7 +283,7 @@ NOME DO INSCRITO
 
 Recebe os trabalhos e os classifica por curso/atividade de inscrição, emitindo comprovante de entrega com os dados do trabalho. (REQUISITOS FUTURO)
 
-[RF019] - Emissão de certificados para organizadores
+###[RF019] - Emissão de certificados para organizadores
 
 Emite os certificados dos ouvintes através do CPF.
 
