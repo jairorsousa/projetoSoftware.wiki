@@ -1,3 +1,5 @@
+
+***
 #Visão geral#
  Projeto do curso de S.I da FACIMP. Disciplina de Projeto de Software. Turma do 4 periodo 2015. O propósito desse projeto  é a criação  de um Sistema web para inscrições e emissões de certificados em eventos acadêmicos.
 #Cliente#
@@ -14,8 +16,8 @@
 #Atributos#
  (caracteristicas ou qualidade não funcionais do sistema)
 
-##atividades## 
-   ###   caso de Usos com base nos requisitos proposto ###
+## atividades
+   ### caso de Usos com base nos requisitos proposto ###
        Atividade do dia 25 de agosto foi dividida em quatro grupos, ficando da seguinte forma:
           Grupo 1 = Jairo, Victor e Reyvick (R01, R06, R10, R15, R19)
           Grupo 2 = Rubem    (R02, R07, R11, R14, R18)
